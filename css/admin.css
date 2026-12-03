@@ -1,0 +1,6 @@
+/* Painel de administração — usa as cores e componentes do estilo.css */
+.avatar{width:48px;height:48px;flex:none;border-radius:50%;background:#e8edf3;color:var(--bs-primary);display:grid;place-items:center;font-family:Poppins,sans-serif;font-weight:600}
+.menu-admin .list-group-item.active{font-weight:500}
+.nav-pills .nav-link:not(.active):not(.disabled){color:var(--bs-primary)}
+.tabela-admin thead th{background:#eceee9;font-size:.75rem;letter-spacing:.04em;font-weight:600;color:#6b6b6b;border:0}
+.tabela-admin tbody tr:last-child td{border-bottom:0}
